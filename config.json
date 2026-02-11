@@ -1,0 +1,78 @@
+{
+  "botToken": "YOUR_DISCORD_BOT_TOKEN",
+  "licenseKey": "YOUR_PRODUCT_LICENSE_KEY",
+  "guildId": "YOUR_DISCORD_GUILD_ID",
+  "teamChannelId": "YOUR_DISCORD_TEAM_CHANNEL_ID",
+  "thumbnail": "https://example.com/your-thumbnail.png",
+  "updateInterval": 300000,
+
+  "api": {
+    "enabled": true,
+    "port": 8080
+  },
+  
+  "activity": {
+    "name": "Team List",
+    "type": "Watching",
+    "status": "online",
+    "url": ""
+  },
+
+  "statusTexts": {
+    "online": "🟢 Online",
+    "idle": "🌙 Away",
+    "dnd": "🔴 Do Not Disturb",
+    "offline": "⚫️ Offline"
+  },
+  
+  "embed": {
+    "title": "👥 Team List",
+    "continuedTitle": "👥 Team List (Continued)",
+    "color": "#98f5ff",
+    "footerText": "Last updated",
+    "roleFormat": "**{roleName}** ({memberCount})\n{memberList}\n\n",
+    "memberFormat": "• <@{memberId}> ({status})"
+  },
+  
+  "messages": {
+    "errorLoadingMembers": "❌ Error loading members. Please ensure the bot has the necessary permissions.",
+    "noTeamRolesDefined": "No team roles are defined in the configuration.",
+    "roleNotFound": "❌ _Role not found (ID: {roleId})_",
+    "noMembers": "_No members_",
+    "errorLoadingRoleMembers": "❌ _Error loading members_",
+    "noTeamMembersFound": "❌ No team members could be found."
+  },
+  
+  "teamRoles": [
+    {
+      "name": "👑 Owner",
+      "id": "ROLE_ID_1"
+    },
+    {
+      "name": "🛡️ Admin",
+      "id": "ROLE_ID_2"
+    },
+    {
+      "name": "⚔️ Moderator",
+      "id": "ROLE_ID_3"
+    },
+    {
+      "name": "🎮 Supporter",
+      "id": "ROLE_ID_4"
+    },
+    {
+      "name": "🎨 Designer",
+      "id": "ROLE_ID_5"
+    },
+    {
+      "name": "💻 Developer",
+      "id": "ROLE_ID_6"
+    },
+    {
+      "name": "🎬 Content Creator",
+      "id": "ROLE_ID_7"
+    }
+  ],
+  
+  "teamListMessageId": ""
+}
